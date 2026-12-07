@@ -1,3 +1,7 @@
 .idea
 .vs
 .env*
+
+# Blender autosaves: .blend1 (and .blend2...) next to the file, .blend@ while saving
+*.blend[0-9]
+*.blend@

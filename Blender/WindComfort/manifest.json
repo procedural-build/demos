@@ -1,0 +1,9 @@
+{
+  "name": "Blender Wind Comfort",
+  "description": "Run a virtual wind tunnel over a site and then the Lawson wind comfort thresholds for the whole weather year, and load the results onto a probe plane in Blender.",
+  "downloadUrl": "https://github.com/procedural-build/demos/blob/master/Blender/WindComfort/WindComfort-Demo-RevF.blend?raw=true",
+  "pictureUrl": null,
+  "videoUrl": null,
+  "pictureName": null,
+  "tags": ["blender", "wind", "comfort", "outdoor", "cfd"]
+}
